@@ -1,0 +1,41 @@
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/plus-jakarta-sans";
+@import "tailwindcss" source("./");
+@import "./motion.css";
+
+@theme {
+  --color-primary: #253127;
+  --color-secondary: #41483E;
+  --color-gold: #B49A5D;
+  --color-gold-dark: #80652E;
+  --color-beige: #F3ECE4;
+  --color-champagne: #D9CFB5;
+  --color-white: #FFFFFF;
+  --color-border: #E5DCCF;
+  --color-muted: #646B5F;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-heading: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+}
+
+@layer base {
+  header nav a[aria-current="page"] {
+    color: var(--color-gold-dark);
+  }
+
+  body {
+    @apply bg-white font-sans text-primary;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px var(--color-white);
+  }
+}
