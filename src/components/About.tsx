@@ -13,7 +13,7 @@ export function About() {
             Luana Costa
           </h2>
         </div>
-        <div className="max-w-prose space-y-5 leading-relaxed text-secondary sm:text-lg lg:border-l lg:border-champagne lg:pl-10">
+        <div className="max-w-prose space-y-5 text-justify leading-relaxed text-secondary sm:text-lg lg:border-l lg:border-champagne lg:pl-10">
           <p>
             A Luana Costa Consultoria Empresarial e Regularização oferece
             soluções especializadas para empresas e empreendedores em diferentes
